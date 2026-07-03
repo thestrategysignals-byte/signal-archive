@@ -1,3 +1,3 @@
-date,strategy,sha256,committed_at_utc
-2026-06-08,the-strategy,3ae472368a7dd614ea9f462b5b1619e26afffa1ff2c93f00728e1850fc151b68,2026-06-27T14:47:05.665664+00:00
-2026-06-19,the-strategy,afcbab999cbb06d806699676453cbabef8a70987eb78b304d2805cbc124eeb8c,2026-06-20T10:09:31.988678+00:00
+date,strategy,preimage_format,sha256,ots_path,ots_status,committed_at_utc
+2026-06-08,the-strategy,legacy-json,3ae472368a7dd614ea9f462b5b1619e26afffa1ff2c93f00728e1850fc151b68,commitments/the-strategy/2026-06-08.sha256.ots,stamped,2026-06-27T14:47:05.665664+00:00
+2026-06-19,the-strategy,legacy-json,afcbab999cbb06d806699676453cbabef8a70987eb78b304d2805cbc124eeb8c,commitments/the-strategy/2026-06-19.sha256.ots,stamped,2026-06-20T10:09:31.988678+00:00
