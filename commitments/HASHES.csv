@@ -1,3 +1,7 @@
 date,strategy,preimage_format,sha256,ots_path,ots_status,committed_at_utc
-2026-06-08,the-strategy,legacy-json,3ae472368a7dd614ea9f462b5b1619e26afffa1ff2c93f00728e1850fc151b68,commitments/the-strategy/2026-06-08.sha256.ots,stamped,2026-06-27T14:47:05.665664+00:00
-2026-06-19,the-strategy,legacy-json,afcbab999cbb06d806699676453cbabef8a70987eb78b304d2805cbc124eeb8c,commitments/the-strategy/2026-06-19.sha256.ots,stamped,2026-06-20T10:09:31.988678+00:00
+2026-06-08,the-strategy,legacy-json,3ae472368a7dd614ea9f462b5b1619e26afffa1ff2c93f00728e1850fc151b68,commitments/the-strategy/2026-06-08.sha256.ots,present,2026-06-27T14:47:05.665664+00:00
+2026-06-19,the-strategy,legacy-json,afcbab999cbb06d806699676453cbabef8a70987eb78b304d2805cbc124eeb8c,commitments/the-strategy/2026-06-19.sha256.ots,present,2026-06-20T10:09:31.988678+00:00
+2026-06-20,the-strategy,signal-csv-v1,a5f27b7159869fd2245d1505366df1444ab63085eef356f460ecdcf0b481d34c,commitments/the-strategy/2026-06-20.sha256.ots,stamped,2026-07-11T16:32:35.964288+00:00
+2026-06-27,the-strategy,signal-csv-v1,a7cc812240bc0190af8e4ce3b72d213afd57937f55a53f69efc9fd238ee04fa4,commitments/the-strategy/2026-06-27.sha256.ots,stamped,2026-07-11T16:32:37.004941+00:00
+2026-07-04,the-strategy,signal-csv-v1,d707f86f036d37150fff958e59293ad7197028b0f9f7a88d6f0a25425f888523,commitments/the-strategy/2026-07-04.sha256.ots,stamped,2026-07-11T16:32:38.026705+00:00
+2026-07-11,the-strategy,signal-csv-v1,e8d99670841582b7a118c186d5d75c4bfaa4f04d0e5b95f522350ae3cb8c87e1,commitments/the-strategy/2026-07-11.sha256.ots,stamped,2026-07-11T16:32:39.025897+00:00
