@@ -48,4 +48,4 @@ date,strategy,preimage_format,sha256,ots_path,ots_status,committed_at_utc
 2026-07-04,the-strategy,signal-csv-v1,d707f86f036d37150fff958e59293ad7197028b0f9f7a88d6f0a25425f888523,commitments/the-strategy/2026-07-04.sha256.ots,present,2026-07-11T16:32:38.026705+00:00
 2026-07-04,the-strategy-institutional,signal-csv-v1,41dbeb221be21c3011bbb469de4130d926d2d8cabaf8ad72d301978f2ddd35a7,commitments/the-strategy-institutional/2026-07-04.sha256.ots,present,2026-07-11T19:52:05.654750+00:00
 2026-07-11,the-strategy,signal-csv-v1,e8d99670841582b7a118c186d5d75c4bfaa4f04d0e5b95f522350ae3cb8c87e1,commitments/the-strategy/2026-07-11.sha256.ots,present,2026-07-11T16:32:39.025897+00:00
-2026-07-11,the-strategy-institutional,signal-csv-v1,12ae68cf3236c0e83dcc7fb7aed7e54b32b9dc06e3623f79d1ecf1a096c8c8c9,commitments/the-strategy-institutional/2026-07-11.sha256.ots,stamped,2026-07-11T19:52:30.221840+00:00
+2026-07-11,the-strategy-institutional,signal-csv-v1,12ae68cf3236c0e83dcc7fb7aed7e54b32b9dc06e3623f79d1ecf1a096c8c8c9,commitments/the-strategy-institutional/2026-07-11.sha256.ots,present,2026-07-11T19:52:30.221840+00:00
